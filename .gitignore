@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Raw data is not redistributed (download it from Kaggle, see README)
+data/*.csv
